@@ -1,0 +1,3 @@
+.venv
+notebooks/chroma_music_db
+.env
